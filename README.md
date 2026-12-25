@@ -4,7 +4,7 @@ Three models look for pneumonia in small chest X-rays. Each one may skip the cas
 
 **Short answer:** somewhat, but less than it promises. Cut-offs that kept errors at or below 1% on validation data gave 9% to 12% errors on the test set.
 
-**This project was built with AI assistance (Claude).** It is a learning project, not a medical tool.
+It is a learning project, not a medical tool.
 
 ## Results on the test set
 
@@ -48,3 +48,5 @@ To run it on your own computer, install the packages in `requirements.txt` first
 ## Data
 
 PneumoniaMNIST from [MedMNIST v2](https://medmnist.com), CC BY 4.0. Yang et al., "MedMNIST v2: A large-scale lightweight benchmark for 2D and 3D biomedical image classification", *Scientific Data*, 2023.
+
+**This project was built with AI assistance.** 
