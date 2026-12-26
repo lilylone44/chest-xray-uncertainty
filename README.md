@@ -1,5 +1,7 @@
 # When should a chest X-ray model say "I'm not sure"?
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lilylone44/chest-xray-uncertainty/blob/main/xray_not_sure.ipynb)
+
 Three models look for pneumonia in small chest X-rays. Each one may skip the cases it is least sure about. The question is how much safer that makes it.
 
 **Short answer:** somewhat, but less than it promises. Cut-offs that kept errors at or below 1% on validation data gave 9% to 12% errors on the test set.
