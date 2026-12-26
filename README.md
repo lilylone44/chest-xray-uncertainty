@@ -51,4 +51,4 @@ To run it on your own computer, install the packages in `requirements.txt` first
 
 PneumoniaMNIST from [MedMNIST v2](https://medmnist.com), CC BY 4.0. Yang et al., "MedMNIST v2: A large-scale lightweight benchmark for 2D and 3D biomedical image classification", *Scientific Data*, 2023.
 
-**This project was built with AI assistance.** 
+Parts of the code were written with AI assistance. I ran the experiments, checked the results and wrote up the conclusions.
